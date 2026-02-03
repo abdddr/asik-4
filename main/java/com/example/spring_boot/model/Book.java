@@ -7,6 +7,7 @@ public class Book {
     private boolean isBorrowed;
     private Integer borrowedBy; // nullable
 
+
     public Book() {}
 
     public Book(String isbn, String title, String author, boolean isBorrowed, Integer borrowedBy) {
